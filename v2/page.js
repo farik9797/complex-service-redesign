@@ -25,6 +25,9 @@ document.querySelectorAll('form.form').forEach((form) => {
   const file = form.querySelector('input[type="file"]');
   const fileName = form.querySelector('.file__name');
   const fileLabel = fileName?.textContent;
+  form.addEventListener('input', (e) => { // clear the error mark as soon as a required field is filled
+    if (e.target.matches('[aria-invalid="true"]') && e.target.value.trim()) e.target.setAttribute('aria-invalid', 'false');
+  });
   file?.addEventListener('change', () => { fileName.textContent = file.files[0]?.name || fileLabel; });
   form.addEventListener('submit', (e) => {
     e.preventDefault();
