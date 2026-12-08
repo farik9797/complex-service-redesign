@@ -1,0 +1,66 @@
+/* Hallmark · shape: Stage, head left and the working mould right · genre: modern-minimal · theme: custom (client brand) · job: hire · idea: "the mould runs its cycle on the first screen" · vibe: "steel, precision, quiet engineering, molten signal"
+ * paper: #0C2442 · accent: #F2A541 · display: Onest · body: Onest · hero: head on columns 1 to 5, live Three.js mould on 6 to 12 · nav: edge-aligned, wordmark, links, phone and one action · footer: none (first screen only) · imagery: the product built in 3D (procedural stand-in until client STEP) · signature: a cutaway mould filling, opening and ejecting the part, its phase named below
+ * waive 77: first-screen prototype by request, sections come after approval
+ * axes: navy/grotesque/amber · posture: stage · contrast: pass · fold: pass · v2.0.0 · mode: fast */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, the scene is procedural until the client sends a real mould model */
+@import url("./tokens.css");
+@import url("./base.css");
+
+.nav { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.nav__in { display: flex; align-items: center; gap: var(--space-xl); min-height: 72px; }
+.wordmark { font-weight: 700; font-size: var(--text-lg); text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
+.nav__links { display: flex; gap: var(--space-lg); margin: 0; padding: 0; list-style: none; font-size: var(--text-sm); }
+.nav__links a { white-space: nowrap; text-decoration: none; color: var(--color-ink-2); padding-block: var(--space-xs); }
+.nav__links a:hover { color: var(--color-ink); }
+.nav__end { margin-left: auto; display: flex; align-items: center; gap: var(--space-lg); }
+.phone { text-decoration: none; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.phone:hover { color: var(--color-accent); }
+
+.btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: var(--radius-card); border: var(--rule-hair) solid transparent; font-weight: 600; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 85%, var(--color-ink)); }
+.btn--ghost { border-color: var(--color-rule); color: var(--color-ink); background: transparent; }
+.btn--ghost:hover { border-color: var(--color-ink-2); }
+.btn--small { min-height: 40px; padding: 0 var(--space-md); font-size: var(--text-sm); }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
+
+.hero { min-height: calc(100svh - 73px); display: flex; align-items: center; }
+.hero__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); align-items: center; padding-block: var(--space-xl); }
+.hero__text { grid-column: 1 / 6; display: grid; gap: var(--space-lg); }
+.hero h1 { font-size: var(--text-display-s); font-weight: 600; line-height: 1.04; letter-spacing: var(--tracking-display); }
+.lead { font-size: var(--text-lead); color: var(--color-ink-2); max-width: 30ch; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xs); }
+.facts { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); margin: var(--space-lg) 0 0; padding: var(--space-md) 0 0; list-style: none; border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); }
+
+.stage { grid-column: 6 / 13; position: relative; display: grid; gap: var(--space-md); }
+.stage__canvas { position: relative; aspect-ratio: 7 / 5; width: 100%; }
+.stage__canvas canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; }
+.stage__canvas canvas:active { cursor: grabbing; }
+.stage__fallback { position: absolute; inset: 0; display: grid; place-items: center; color: var(--color-muted); font-size: var(--text-sm); border: var(--rule-hair) dashed var(--color-rule); border-radius: var(--radius-card); }
+.stage.is-live .stage__fallback { display: none; }
+.stage__bar { display: flex; align-items: center; gap: var(--space-lg); }
+.phases { display: flex; flex-wrap: wrap; gap: var(--space-2xs) var(--space-lg); margin: 0; padding: 0; list-style: none; font-size: var(--text-sm); color: var(--color-muted); }
+.phases li { transition: color var(--dur-short) var(--ease-out); }
+.phases li.is-on { color: var(--color-accent); }
+.stage__bar .btn { margin-left: auto; }
+
+.menu { display: none; }
+
+@media (max-width: 87.5rem) { .nav__links { display: none; } .menu { display: block; } }
+@media (max-width: 60rem) {
+  .hero { min-height: 0; }
+  .hero__text, .stage { grid-column: 1 / -1; }
+  .stage__canvas { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 40rem) {
+  .nav__end .btn, .nav__end .phone { display: none; }
+  .nav__in { gap: var(--space-md); }
+}
+.menu summary { list-style: none; cursor: pointer; padding: var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); font-size: var(--text-sm); }
+.menu summary::-webkit-details-marker { display: none; }
+.menu summary:hover { border-color: var(--color-ink-2); }
+.menu[open] ul { position: absolute; right: var(--gutter); top: 72px; z-index: var(--z-dropdown); display: grid; gap: var(--space-xs); margin: 0; padding: var(--space-md) var(--space-lg); list-style: none; background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); }
+.menu a { text-decoration: none; white-space: nowrap; }
+.nav { position: relative; }
+.menu:not([open]) ul { display: none; }

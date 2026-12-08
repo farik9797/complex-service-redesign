@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Изготовление пресс-форм под ключ | Комплекс-Сервис, Минск</title>
+<meta name="description" content="Прототип первого экрана: проектирование и изготовление пресс-форм для литья пластмасс в Минске с 1988 года.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav__in">
+    <a class="wordmark" href="#">Комплекс-Сервис</a>
+    <ul class="nav__links">
+      <li><a href="#">Решения</a></li>
+      <li><a href="#">Производство</a></li>
+      <li><a href="#">Направления</a></li>
+      <li><a href="#">Возможности</a></li>
+      <li><a href="#">О компании</a></li>
+      <li><a href="#">Блог</a></li>
+      <li><a href="#">Контакты</a></li>
+    </ul>
+    <div class="nav__end">
+      <a class="phone" href="tel:+375296862240">+375 29 686-22-40</a>
+      <a class="btn btn--primary btn--small" href="#zapros">Отправить запрос</a>
+      <details class="menu">
+        <summary>Меню</summary>
+        <ul>
+          <li><a href="#">Решения</a></li>
+          <li><a href="#">Производство</a></li>
+          <li><a href="#">Направления</a></li>
+          <li><a href="#">Возможности</a></li>
+          <li><a href="#">О компании</a></li>
+          <li><a href="#">Блог</a></li>
+          <li><a href="#">Контакты</a></li>
+          <li><a href="tel:+375296862240">+375 29 686-22-40</a></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1>Изготовление пресс-форм под ключ</h1>
+        <p class="lead">Проектируем и делаем формы для литья пластмасс в Минске с 1988 года.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#zapros">Отправить запрос</a>
+          <a class="btn btn--ghost" href="#">Как мы работаем</a>
+        </div>
+        <ul class="facts">
+          <li>ISO 9001:2015</li>
+          <li>Поставки в Европу, США и СНГ</li>
+          <li>Станки с ЧПУ на 3, 4 и 5 осей</li>
+        </ul>
+      </div>
+
+      <figure class="stage" id="stage" aria-label="Схема пресс-формы в разрезе: цикл литья" style="margin:0">
+        <div class="stage__canvas" id="mould">
+          <div class="stage__fallback">Схема пресс-формы в разрезе</div>
+        </div>
+        <div class="stage__bar">
+          <ol class="phases" id="phases" aria-hidden="true">
+            <li>Впрыск</li>
+            <li>Охлаждение</li>
+            <li>Раскрытие</li>
+            <li>Выталкивание</li>
+            <li>Смыкание</li>
+          </ol>
+          <button class="btn btn--ghost btn--small" id="pause" type="button" hidden>Пауза</button>
+        </div>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="./hero3d.js"></script>
+</body>
+</html>
