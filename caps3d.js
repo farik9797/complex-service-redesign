@@ -1,6 +1,6 @@
 // Scene 3: four mould types in one shared scene, switched by tabs (ТЗ variant Б: one WebGL context instead of four).
 import * as THREE from 'three';
-import { colors, makeStage, pointer, reduced, ease, seg } from './mould.js';
+import { colors, makeStage, pointer, reduced, ease, seg } from './mould.js?v=2';
 
 const section = document.getElementById('caps');
 const host = document.getElementById('caps3d');
