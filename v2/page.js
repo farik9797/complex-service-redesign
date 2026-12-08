@@ -20,11 +20,10 @@ document.addEventListener('click', (e) => {
   });
 });
 
-const form = document.querySelector('#zayavka form');
-if (form) {
-  const note = document.getElementById('form-note');
+document.querySelectorAll('form.form').forEach((form) => {
+  const note = form.querySelector('.form__note');
   const file = form.querySelector('input[type="file"]');
-  const fileName = document.getElementById('file-name');
+  const fileName = form.querySelector('.file__name');
   const fileLabel = fileName?.textContent;
   file?.addEventListener('change', () => { fileName.textContent = file.files[0]?.name || fileLabel; });
   form.addEventListener('submit', (e) => {
@@ -37,6 +36,20 @@ if (form) {
     });
     if (bad) { note.textContent = 'Заполните отмеченные поля.'; bad.focus(); return; }
     note.textContent = 'Это прототип: заявка никуда не отправляется.';
+  });
+});
+
+// request popup: the header/hero buttons open it; without JS they still jump to #zayavka
+const req = document.getElementById('req');
+if (req?.showModal) {
+  document.querySelectorAll('[data-req]').forEach((a) => a.addEventListener('click', (e) => {
+    e.preventDefault();
+    req.showModal();
+  }));
+  req.querySelector('[data-close]').addEventListener('click', () => req.close());
+  req.addEventListener('click', (e) => { // backdrop: click outside the dialog box
+    const r = req.getBoundingClientRect();
+    if (e.target === req && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) req.close();
   });
 }
 
