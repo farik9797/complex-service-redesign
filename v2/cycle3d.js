@@ -1,11 +1,9 @@
-// Scene 2: exploded view; a click on a step tile opens the panel and plays that step.
+// Scene 2: exploded view; hovering a step tile plays that step inside the tile (tap on touch).
 import * as THREE from 'three';
 import { buildMould, colors, makeStage, pointer, reduced, ease, seg } from './mould.js';
 
-const panel = document.getElementById('cycle-panel');
 const host = document.getElementById('cycle3d');
 const steps = [...document.querySelectorAll('.step')];
-const info = { num: document.getElementById('cycle-num'), title: document.getElementById('cycle-title'), text: document.getElementById('cycle-text') };
 const TEXT = [
   ['Проектирование', 'Конструкцию, охлаждение и литниковую систему прорабатываем в 3D до первого реза металла.'],
   ['Изготовление на ЧПУ', 'Плиты и формообразующие детали обрабатываем на станках с ЧПУ на 3, 4 и 5 осей и электроэрозией.'],
@@ -15,10 +13,9 @@ const TEXT = [
   ['Испытания и передача', 'Собираем форму, отливаем пробные детали и передаём форму заказчику.'],
 ];
 
-// the panel is hidden until the first click, so the renderer is created then
+// the host is hidden until the first hover, so the renderer is created then
 let ctl = null;
 function start() {
-  panel.hidden = false;
   const s3 = makeStage(host, 30);
   if (!s3) return null;
   const { renderer, scene, camera, resize } = s3;
@@ -114,22 +111,31 @@ function start() {
   return {
     show(i) {
       cur = i; u = 0;
-      if (!open) { open = true; panel.hidden = false; last = performance.now(); requestAnimationFrame(frame); }
+      resize();
+      if (!open) { open = true; last = performance.now(); requestAnimationFrame(frame); }
     },
-    hide() { open = false; panel.hidden = true; },
+    hide() { open = false; },
     kick() { requestAnimationFrame(frame); },
   };
 }
 
-function select(i) {
-  steps.forEach((s, n) => s.classList.toggle('is-on', n === i));
-  info.num.textContent = String(i + 1).padStart(2, '0');
-  [info.title.textContent, info.text.textContent] = TEXT[i];
+// on: true = play, false = stop, undefined = toggle
+function play(i, on) {
+  const btn = steps[i];
+  if (on === undefined) on = !btn.classList.contains('is-on');
+  steps.forEach((x) => x.classList.remove('is-on'));
+  if (!on) { host.hidden = true; ctl?.hide(); return; }
+  btn.querySelector('.step__media').append(host);
+  host.hidden = false;
+  btn.classList.add('is-on');
   if (!ctl) { ctl = start(); if (!ctl) return; ctl.show(i); ctl.kick(); } else ctl.show(i);
-  panel.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' });
 }
-steps.forEach((s, i) => s.addEventListener('click', () => select(i)));
-document.getElementById('cycle-close').addEventListener('click', () => {
-  ctl?.hide();
-  steps.forEach((s) => s.classList.remove('is-on'));
+steps.forEach((x, i) => {
+  // mouse: play while hovered; touch and keyboard: click toggles
+  x.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') play(i, true); });
+  x.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') play(i, false); });
+  x.addEventListener('click', (e) => {
+    if (e.pointerType === 'mouse' || e.target.closest('canvas')) return;
+    play(i);
+  });
 });

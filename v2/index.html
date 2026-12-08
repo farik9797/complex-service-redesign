@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./styles.css?v=6">
 <script type="importmap">
 { "imports": {
   "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
@@ -114,25 +114,15 @@
         <a class="more" href="https://complex-service.com/izgotovlenie-pressform/">Узнать больше <i data-lucide="arrow-right"></i></a>
       </div>
       <ol class="steps">
-        <li><button class="step" type="button" data-step="0"><span class="step__n">01</span><img src="./img/step-1.webp" alt=""><span class="step__t">Проектирование</span></button></li>
-        <li><button class="step" type="button" data-step="1"><span class="step__n">02</span><img src="./img/step-2.webp" alt=""><span class="step__t">Изготовление на ЧПУ</span></button></li>
-        <li><button class="step" type="button" data-step="2"><span class="step__n">03</span><img src="./img/step-3.webp" alt=""><span class="step__t">Термообработка</span></button></li>
-        <li><button class="step" type="button" data-step="3"><span class="step__n">04</span><img src="./img/step-4.webp" alt=""><span class="step__t">Контроль</span></button></li>
-        <li><button class="step" type="button" data-step="4"><span class="step__n">05</span><img src="./img/step-5.webp" alt=""><span class="step__t">Охлаждение</span></button></li>
-        <li><button class="step" type="button" data-step="5"><span class="step__n">06</span><img src="./img/step-6.webp" alt=""><span class="step__t">Испытания и передача</span></button></li>
+        <li><button class="step" type="button" data-step="0"><span class="step__n">01</span><span class="step__media"><img src="./img/step-1.webp" alt=""><span class="step__d">Конструкцию, охлаждение и литниковую систему прорабатываем в 3D до первого реза металла.</span></span><span class="step__t">Проектирование</span></button></li>
+        <li><button class="step" type="button" data-step="1"><span class="step__n">02</span><span class="step__media"><img src="./img/step-2.webp" alt=""><span class="step__d">Плиты и формообразующие детали обрабатываем на станках с ЧПУ на 3, 4 и 5 осей и электроэрозией.</span></span><span class="step__t">Изготовление на ЧПУ</span></button></li>
+        <li><button class="step" type="button" data-step="2"><span class="step__n">03</span><span class="step__media"><img src="./img/step-3.webp" alt=""><span class="step__d">Формообразующие детали закаливаем на своём участке термообработки.</span></span><span class="step__t">Термообработка</span></button></li>
+        <li><button class="step" type="button" data-step="3"><span class="step__n">04</span><span class="step__media"><img src="./img/step-4.webp" alt=""><span class="step__d">Геометрию сверяем с 3D-моделью на измерительной машине EROWA CMM QI.</span></span><span class="step__t">Контроль</span></button></li>
+        <li><button class="step" type="button" data-step="4"><span class="step__n">05</span><span class="step__media"><img src="./img/step-5.webp" alt=""><span class="step__d">Каналы ставим так, чтобы деталь остывала быстро и равномерно: от этого зависит цикл литья.</span></span><span class="step__t">Охлаждение</span></button></li>
+        <li><button class="step" type="button" data-step="5"><span class="step__n">06</span><span class="step__media"><img src="./img/step-6.webp" alt=""><span class="step__d">Собираем форму, отливаем пробные детали и передаём форму заказчику.</span></span><span class="step__t">Испытания и передача</span></button></li>
       </ol>
     </div>
-    <div class="container">
-      <div class="cycle__panel" id="cycle-panel" hidden>
-        <div class="cycle__canvas" id="cycle3d"></div>
-        <div class="cycle__info">
-          <p class="cycle__num" id="cycle-num">01</p>
-          <h3 id="cycle-title">Проектирование</h3>
-          <p id="cycle-text">Конструкцию, охлаждение и литниковую систему прорабатываем в 3D до первого реза металла.</p>
-          <button class="btn btn--ghost-dark btn--sm" id="cycle-close" type="button">Свернуть <i data-lucide="x"></i></button>
-        </div>
-      </div>
-    </div>
+    <div class="cycle__canvas" id="cycle3d" hidden></div>
   </section>
 
   <!-- 3. Capabilities: scene 3 on play -->
@@ -253,9 +243,9 @@
   </div>
 </footer>
 
-<script type="module" src="./hero3d.js"></script>
-<script type="module" src="./cycle3d.js"></script>
-<script type="module" src="./caps3d.js"></script>
-<script type="module" src="./page.js"></script>
+<script type="module" src="./hero3d.js?v=6"></script>
+<script type="module" src="./cycle3d.js?v=6"></script>
+<script type="module" src="./caps3d.js?v=6"></script>
+<script type="module" src="./page.js?v=6"></script>
 </body>
 </html>
