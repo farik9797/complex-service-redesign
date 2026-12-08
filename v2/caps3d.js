@@ -1,6 +1,6 @@
 // Scene 3: four mould types in one shared WebGL context; a click on a card plays its scene inside that card.
 import * as THREE from 'three';
-import { colors, makeStage, pointer, reduced, ease, seg } from './mould.js';
+import { colors, makeStage, pointer, reduced, ease, seg } from './mould.js?v=13';
 
 const section = document.getElementById('vozmozhnosti');
 const host = document.getElementById('caps3d');

@@ -1,6 +1,6 @@
 // Scene 2: exploded view; hovering a step tile plays that step inside the tile (tap on touch).
 import * as THREE from 'three';
-import { buildMould, colors, makeStage, pointer, reduced, ease, seg } from './mould.js';
+import { buildMould, colors, makeStage, pointer, reduced, ease, seg } from './mould.js?v=13';
 
 const host = document.getElementById('cycle3d');
 const steps = [...document.querySelectorAll('.step')];
@@ -43,14 +43,14 @@ function start() {
   P.aPlate.add(new THREE.Points(cavGeo, dotMat));
   const N = [coreGeo, pts.length / 3, cavGeo, cavPts.length / 3];
 
-  const solidMats = [mats.steel, mats.cut, mats.hotSteel, mats.hotCut];
+  const solidMats = [mats.steel, mats.cut, mats.hotSteel, mats.hotCut, mats.brass, mats.dark];
   solidMats.forEach((m) => { m.transparent = true; });
 
   function pose(i, u) {
     // 1 design: blueprint lines turn into steel
     const solid = i === 0 ? ease(u) : 1;
     solidMats.forEach((m) => { m.opacity = solid; m.depthWrite = solid > 0.95; });
-    mats.edgeMat.opacity = 0.18 + 0.62 * (1 - solid);
+    mats.edgeMat.opacity = 0.8 * (1 - solid);
 
     // 2 machining: plates come apart; 6 trials: they close again
     const out = i === 0 ? 0 : i === 1 ? ease(u) : i === 5 ? 1 - ease(seg(u, 0, 0.4)) : 1;

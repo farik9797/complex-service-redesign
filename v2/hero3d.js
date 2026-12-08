@@ -1,6 +1,6 @@
 // Scene 1: the mould runs one moulding cycle on the first screen.
 import * as THREE from 'three';
-import { buildMould, colors, makeStage, pointer, reduced, ease, seg } from './mould.js';
+import { buildMould, colors, makeStage, pointer, reduced, ease, seg } from './mould.js?v=13';
 
 const stage = document.getElementById('stage');
 const host = document.getElementById('mould');
