@@ -39,3 +39,8 @@ if (form) {
     note.textContent = 'Это прототип: заявка никуда не отправляется.';
   });
 }
+
+// reduced motion: keep the production video on its poster frame
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video[autoplay]').forEach((v) => { v.removeAttribute('autoplay'); v.pause(); });
+}

@@ -141,7 +141,7 @@ body { background: var(--color-navy-900); color: var(--color-white); }
 .prod__grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 6fr) minmax(0, 3fr); gap: var(--space-xl); align-items: center; }
 .prod .sec__head { padding-block: 56px; }
 .prod__media { align-self: stretch; margin-block: 0; }
-.prod__media img { width: 100%; height: 100%; min-height: 340px; object-fit: cover; mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent); }
+.prod__media video { display: block; width: 100%; height: 100%; min-height: 340px; object-fit: cover; mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent); }
 .checks { display: grid; gap: 22px; margin: 0; padding: 0; list-style: none; }
 .checks li { display: flex; gap: 14px; align-items: flex-start; font-weight: 500; }
 .checks [data-lucide], .checks .lucide { width: 26px; height: 26px; color: var(--color-accent); }
