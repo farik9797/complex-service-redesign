@@ -14,7 +14,7 @@
   --color-rule: #24426C;
   --color-accent: #F2A541; --color-accent-ink: #0C2442; --color-focus: #F2A541;
   /* 3D scene reads these */
-  --color-steel: #6F7C8A; --color-steel-cut: #A9B4BF; --color-plastic: #E4EAF0; --color-coolant: #6FB0F0;
+  --color-steel: #6F7C8A; --color-steel-cut: #A9B4BF; --color-plastic: #E4EAF0; --color-coolant: #6FB0F0; --color-brass: #C9A15A; --color-second: #3B4756;
   --font-display: "Onest", ui-sans-serif, system-ui, sans-serif; --font-body: "Onest", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
   --radius-card: 4px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
   --tracking-display: -0.02em;

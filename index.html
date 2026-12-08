@@ -104,9 +104,41 @@
       </div>
     </div>
   </section>
+
+  <section class="caps" id="caps" aria-labelledby="caps-h">
+    <div class="container caps__grid">
+      <div class="caps__text">
+        <h2 id="caps-h">Какие формы делаем</h2>
+        <div class="caps__list" role="tablist" aria-label="Типы пресс-форм" aria-orientation="vertical">
+          <button class="cap" role="tab" id="cap-1" aria-controls="caps3d" aria-selected="true" type="button">
+            <span class="cap__name">Тонкостенное литьё</span>
+            <span class="cap__desc">Для деталей с тонкими стенками: расплав должен заполнить полость раньше, чем начнёт застывать.</span>
+          </button>
+          <button class="cap" role="tab" id="cap-2" aria-controls="caps3d" aria-selected="false" type="button">
+            <span class="cap__name">Формы с закладными</span>
+            <span class="cap__desc">Металлическую вставку кладут в форму, и пластик отливается вокруг неё.</span>
+          </button>
+          <button class="cap" role="tab" id="cap-3" aria-controls="caps3d" aria-selected="false" type="button">
+            <span class="cap__name">Формы со скручиванием</span>
+            <span class="cap__desc">Для деталей с резьбой: резьбовой знак выкручивается из детали до того, как её снимут.</span>
+          </button>
+          <button class="cap" role="tab" id="cap-4" aria-controls="caps3d" aria-selected="false" type="button">
+            <span class="cap__name">Двухкомпонентные формы</span>
+            <span class="cap__desc">Деталь из двух материалов или цветов за один цикл: второй слой отливается поверх первого.</span>
+          </button>
+        </div>
+      </div>
+      <div class="caps__stage">
+        <div class="caps__canvas" id="caps3d" role="tabpanel" aria-label="Схема выбранного типа формы">
+          <div class="stage__fallback">Схема выбранного типа формы</div>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <script type="module" src="./hero3d.js"></script>
 <script type="module" src="./cycle3d.js"></script>
+<script type="module" src="./caps3d.js"></script>
 </body>
 </html>
