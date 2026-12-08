@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Изготовление пресс-форм под ключ | Комплекс-Сервис, Минск</title>
+<meta name="description" content="Проектирование и изготовление пресс-форм для литья пластмасс в Минске с 1988 года. Полный цикл на собственном оборудовании.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+} }
+</script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@1.88.0/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="container hdr__in">
+    <a class="logo" href="#top" aria-label="Комплекс-Сервис, на главную">
+      <img src="./img/logo.png" alt="" width="105" height="44" onerror="this.remove()">
+      <span class="logo__txt"><b>COMPLEX-SERVICE</b><small>пресс-формы для литья пластмасс</small></span>
+    </a>
+    <nav class="nav" aria-label="Основное меню">
+      <ul>
+        <li class="has-sub"><button type="button" aria-expanded="false">Решения <i data-lucide="chevron-down"></i></button>
+          <ul class="sub">
+            <li><a href="https://complex-service.com/proektirovanie-pressform/">Проектирование</a></li>
+            <li><a href="https://complex-service.com/izgotovlenie-pressform/">Изготовление</a></li>
+            <li><a href="https://complex-service.com/zakupki/">Закупки</a></li>
+            <li><a href="https://complex-service.com/termoobrabotka/">Термообработка</a></li>
+            <li><a href="https://complex-service.com/izmerenie/">Гарантия качества</a></li>
+            <li><a href="https://complex-service.com/litjo/">Испытания форм</a></li>
+          </ul>
+        </li>
+        <li><a href="https://complex-service.com/proizvodstvo/">Производство</a></li>
+        <li class="has-sub"><button type="button" aria-expanded="false">Направления <i data-lucide="chevron-down"></i></button>
+          <ul class="sub">
+            <li><a href="https://complex-service.com/avtomobilnaja/">Автомобилестроение</a></li>
+            <li><a href="https://complex-service.com/korpusnye-izdelija/">Промышленность</a></li>
+            <li><a href="https://complex-service.com/medecina/">Медицина</a></li>
+            <li><a href="https://complex-service.com/upakovka/">Упаковка</a></li>
+            <li><a href="https://complex-service.com/customru/">Под заказ</a></li>
+          </ul>
+        </li>
+        <li><a href="https://complex-service.com/vozmozhnosti/">Возможности</a></li>
+        <li><a href="https://complex-service.com/about/">О компании</a></li>
+        <li><a href="https://complex-service.com/blog/">Блог</a></li>
+        <li><a href="https://complex-service.com/contacty/">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="hdr__end">
+      <a class="hdr__phone" href="tel:+375296862240"><i data-lucide="phone"></i>+375 29 686-22-40</a>
+      <a class="btn btn--accent btn--sm" href="#zayavka">Отправить запрос <i data-lucide="arrow-right"></i></a>
+      <span class="lang"><a href="#" aria-current="true">RU</a><a href="https://complex-service.com/en/">EN</a></span>
+      <details class="burger">
+        <summary aria-label="Меню"><i data-lucide="menu"></i></summary>
+        <ul>
+          <li><a href="https://complex-service.com/proektirovanie-pressform/">Решения</a></li>
+          <li><a href="https://complex-service.com/proizvodstvo/">Производство</a></li>
+          <li><a href="https://complex-service.com/avtomobilnaja/">Направления</a></li>
+          <li><a href="https://complex-service.com/vozmozhnosti/">Возможности</a></li>
+          <li><a href="https://complex-service.com/about/">О компании</a></li>
+          <li><a href="https://complex-service.com/blog/">Блог</a></li>
+          <li><a href="https://complex-service.com/contacty/">Контакты</a></li>
+          <li><a href="tel:+375296862240">+375 29 686-22-40</a></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. Hero: scene 1 -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true"><img src="./img/hero-bg.webp" alt=""></div>
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1>Изготовление пресс-форм <span class="hl">под ключ</span> для пластиковых изделий</h1>
+        <p class="hero__lead">Проектирование, производство и испытания в Минске. Полный цикл на собственном оборудовании.</p>
+        <div class="hero__actions">
+          <a class="btn btn--accent" href="#zayavka">Отправить запрос <i data-lucide="arrow-right"></i></a>
+          <a class="btn btn--ghost" href="#cikl"><i data-lucide="play"></i>Как мы работаем</a>
+        </div>
+      </div>
+      <figure class="hero__stage" id="stage">
+        <div class="hero__canvas" id="mould"></div>
+        <figcaption class="phases" id="phases" aria-hidden="true">
+          <span>Впрыск</span><span>Охлаждение</span><span>Раскрытие</span><span>Выталкивание</span><span>Смыкание</span>
+        </figcaption>
+        <button class="pause" id="pause" type="button" hidden aria-label="Пауза"><i data-lucide="pause"></i></button>
+      </figure>
+    </div>
+    <div class="facts">
+      <ul class="container facts__in">
+        <li><i data-lucide="calendar-days"></i><span><b>С 1988 года</b>на рынке</span></li>
+        <li><i data-lucide="shield-check"></i><span><b>ISO 9001:2015</b>система качества</span></li>
+        <li><i data-lucide="globe"></i><span><b>Экспорт в Европу,</b>США и СНГ</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2. Full cycle: scene 2 on click -->
+  <section class="sec sec--light" id="cikl">
+    <div class="container cycle">
+      <div class="sec__head">
+        <p class="eyebrow">Полный цикл</p>
+        <h2>От идеи до готовой детали</h2>
+        <p>Все этапы производства пресс-форм на одном предприятии.</p>
+        <a class="more" href="https://complex-service.com/izgotovlenie-pressform/">Узнать больше <i data-lucide="arrow-right"></i></a>
+      </div>
+      <ol class="steps">
+        <li><button class="step" type="button" data-step="0"><span class="step__n">01</span><img src="./img/step-1.webp" alt=""><span class="step__t">Проектирование</span></button></li>
+        <li><button class="step" type="button" data-step="1"><span class="step__n">02</span><img src="./img/step-2.webp" alt=""><span class="step__t">Изготовление на ЧПУ</span></button></li>
+        <li><button class="step" type="button" data-step="2"><span class="step__n">03</span><img src="./img/step-3.webp" alt=""><span class="step__t">Термообработка</span></button></li>
+        <li><button class="step" type="button" data-step="3"><span class="step__n">04</span><img src="./img/step-4.webp" alt=""><span class="step__t">Контроль</span></button></li>
+        <li><button class="step" type="button" data-step="4"><span class="step__n">05</span><img src="./img/step-5.webp" alt=""><span class="step__t">Охлаждение</span></button></li>
+        <li><button class="step" type="button" data-step="5"><span class="step__n">06</span><img src="./img/step-6.webp" alt=""><span class="step__t">Испытания и передача</span></button></li>
+      </ol>
+    </div>
+    <div class="container">
+      <div class="cycle__panel" id="cycle-panel" hidden>
+        <div class="cycle__canvas" id="cycle3d"></div>
+        <div class="cycle__info">
+          <p class="cycle__num" id="cycle-num">01</p>
+          <h3 id="cycle-title">Проектирование</h3>
+          <p id="cycle-text">Конструкцию, охлаждение и литниковую систему прорабатываем в 3D до первого реза металла.</p>
+          <button class="btn btn--ghost-dark btn--sm" id="cycle-close" type="button">Свернуть <i data-lucide="x"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Capabilities: scene 3 on play -->
+  <section class="sec sec--dark" id="vozmozhnosti">
+    <div class="container split">
+      <div class="sec__head">
+        <p class="eyebrow">Возможности</p>
+        <h2>Какие формы делаем</h2>
+        <p>Нажмите на карточку, чтобы посмотреть, как работает форма.</p>
+        <a class="more" href="https://complex-service.com/vozmozhnosti/">Все возможности <i data-lucide="arrow-right"></i></a>
+      </div>
+      <ul class="caps">
+        <li><button class="cap" type="button" data-cap="0" aria-pressed="false"><span class="cap__media"><img src="./img/cap-thin.webp" alt=""></span><span class="cap__play"><i data-lucide="play"></i></span><span class="cap__t">Тонкостенное литьё</span></button></li>
+        <li><button class="cap" type="button" data-cap="1" aria-pressed="false"><span class="cap__media"><img src="./img/cap-insert.webp" alt=""></span><span class="cap__play"><i data-lucide="play"></i></span><span class="cap__t">Формы с закладными</span></button></li>
+        <li><button class="cap" type="button" data-cap="2" aria-pressed="false"><span class="cap__media"><img src="./img/cap-unscrew.webp" alt=""></span><span class="cap__play"><i data-lucide="play"></i></span><span class="cap__t">Формы со скручиванием</span></button></li>
+        <li><button class="cap" type="button" data-cap="3" aria-pressed="false"><span class="cap__media"><img src="./img/cap-2k.webp" alt=""></span><span class="cap__play"><i data-lucide="play"></i></span><span class="cap__t">Двухкомпонентные формы</span></button></li>
+      </ul>
+    </div>
+    <div id="caps3d" class="caps3d" hidden></div>
+  </section>
+
+  <!-- 4. Industries -->
+  <section class="sec sec--light">
+    <div class="container split">
+      <div class="sec__head">
+        <p class="eyebrow">Отрасли</p>
+        <h2>Для каких отраслей делаем формы</h2>
+        <p>Автомобильные детали, корпуса, медицинские изделия и упаковка.</p>
+        <a class="more" href="https://complex-service.com/avtomobilnaja/">Все направления <i data-lucide="arrow-right"></i></a>
+      </div>
+      <ul class="inds">
+        <li><a class="ind" href="https://complex-service.com/avtomobilnaja/"><img src="./img/ind-auto.webp" alt=""><span>Автомобилестроение</span></a></li>
+        <li><a class="ind" href="https://complex-service.com/korpusnye-izdelija/"><img src="./img/ind-housing.webp" alt=""><span>Промышленность</span></a></li>
+        <li><a class="ind" href="https://complex-service.com/medecina/"><img src="./img/ind-med.webp" alt=""><span>Медицина</span></a></li>
+        <li><a class="ind" href="https://complex-service.com/upakovka/"><img src="./img/ind-pack.webp" alt=""><span>Упаковка</span></a></li>
+        <li><a class="ind" href="https://complex-service.com/customru/"><img src="./img/ind-custom.webp" alt=""><span>Под заказ</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. Production -->
+  <section class="sec sec--dark prod">
+    <div class="container prod__grid">
+      <div class="sec__head">
+        <p class="eyebrow">Производство</p>
+        <h2>Современное оборудование и контроль качества</h2>
+        <p>Станки с ЧПУ на 3, 4 и 5 осей, система EROWA и 3D-измерение.</p>
+        <a class="more" href="https://complex-service.com/proizvodstvo/">О нашем производстве <i data-lucide="arrow-right"></i></a>
+      </div>
+      <div class="prod__media"><img src="./img/production.webp" alt="Цех по изготовлению пресс-форм"></div>
+      <ul class="checks">
+        <li><i data-lucide="circle-check"></i>Собственное производство в Минске</li>
+        <li><i data-lucide="circle-check"></i>Система EROWA</li>
+        <li><i data-lucide="circle-check"></i>Измерительная машина EROWA CMM QI</li>
+        <li><i data-lucide="circle-check"></i>Свой участок термообработки</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. Blog -->
+  <section class="sec sec--light sec--tight">
+    <div class="container split">
+      <div class="sec__head">
+        <p class="eyebrow">Блог</p>
+        <h2>Статьи о пресс-формах и литье</h2>
+        <p>52 статьи о конструкции форм, сталях и литье.</p>
+        <a class="more" href="https://complex-service.com/blog/">Все статьи <i data-lucide="arrow-right"></i></a>
+      </div>
+      <ul class="posts">
+        <li><a class="post" href="https://complex-service.com/cikl-litya-vremya-i-sokrashchenie/"><img src="./img/blog-cycle.webp" alt=""><span class="post__b"><time datetime="2026-12-07">07.12.2026</time><span>Цикл литья: из чего складывается время и что помогает его сократить</span></span></a></li>
+        <li><a class="post" href="https://complex-service.com/vytalkivanie-detali-iz-press-formy/"><img src="./img/blog-eject.webp" alt=""><span class="post__b"><time datetime="2026-12-07">07.12.2026</time><span>Выталкивание детали из формы: выталкиватели, сжатый воздух и съёмные плиты</span></span></a></li>
+        <li><a class="post" href="https://complex-service.com/litniki-press-formy-tipy-tochka-vpuska/"><img src="./img/blog-sprue.webp" alt=""><span class="post__b"><time datetime="2026-12-07">07.12.2026</time><span>Литники пресс-формы: типы, положение точки впуска и влияние на деталь</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. Request form -->
+  <section class="sec sec--dark sec--tight" id="zayavka">
+    <div class="container form-grid">
+      <div class="sec__head">
+        <p class="eyebrow">Остались вопросы?</p>
+        <h2>Оставьте заявку, мы свяжемся с вами</h2>
+        <p>Расскажите о детали: материал, размеры, тираж. Приложите чертёж или 3D-модель.</p>
+      </div>
+      <form class="form" id="form" novalidate>
+        <label class="fld"><span class="visually-hidden">Имя</span><input name="name" placeholder="Имя" autocomplete="name" required></label>
+        <label class="fld"><span class="visually-hidden">Компания</span><input name="company" placeholder="Компания" autocomplete="organization"></label>
+        <label class="fld fld--wide"><span class="visually-hidden">Телефон или e-mail</span><input name="contact" placeholder="Телефон или e-mail" required></label>
+        <label class="fld fld--wide"><span class="visually-hidden">Описание детали</span><textarea name="msg" rows="3" placeholder="Описание детали"></textarea></label>
+        <label class="file"><input type="file" name="file" accept=".step,.stp,.iges,.igs,.pdf"><i data-lucide="paperclip"></i><span id="file-name">Прикрепить файл (STEP, IGES, PDF)</span></label>
+        <button class="btn btn--accent" type="submit">Отправить запрос <i data-lucide="arrow-right"></i></button>
+        <p class="form__note" id="form-note" role="status"></p>
+      </form>
+      <ul class="contacts">
+        <li><i data-lucide="map-pin"></i>Минск, Беларусь</li>
+        <li><i data-lucide="phone"></i><span><a href="tel:+375296862240">+375 29 686-22-40</a> (A1)<br><a href="tel:+375173970583">+375 17 397-05-83</a></span></li>
+        <li><i data-lucide="mail"></i><a href="mailto:sale@complex-service.com">sale@complex-service.com</a></li>
+        <li><i data-lucide="flame"></i><span>Термообработка: <a href="tel:+375297524413">+375 29 752-44-13</a><br><a href="mailto:Termo@complex-service.com">Termo@complex-service.com</a></span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="container ftr__in">
+    <a class="logo" href="#top"><img src="./img/logo.png" alt="" width="95" height="40" onerror="this.remove()"><span class="logo__txt"><b>COMPLEX-SERVICE</b><small>пресс-формы для литья пластмасс</small></span></a>
+    <ul class="ftr__nav">
+      <li><a href="https://complex-service.com/proektirovanie-pressform/">Решения</a></li>
+      <li><a href="https://complex-service.com/proizvodstvo/">Производство</a></li>
+      <li><a href="https://complex-service.com/avtomobilnaja/">Направления</a></li>
+      <li><a href="https://complex-service.com/vozmozhnosti/">Возможности</a></li>
+      <li><a href="https://complex-service.com/about/">О компании</a></li>
+      <li><a href="https://complex-service.com/blog/">Блог</a></li>
+      <li><a href="https://complex-service.com/contacty/">Контакты</a></li>
+    </ul>
+    <p class="ftr__copy">© 2026 ПК «Комплекс-Сервис»</p>
+    <a class="totop" href="#top" aria-label="Наверх"><i data-lucide="arrow-up"></i></a>
+  </div>
+</footer>
+
+<script type="module" src="./hero3d.js"></script>
+<script type="module" src="./cycle3d.js"></script>
+<script type="module" src="./caps3d.js"></script>
+<script type="module" src="./page.js"></script>
+</body>
+</html>

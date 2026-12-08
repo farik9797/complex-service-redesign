@@ -1,0 +1,20 @@
+:root {
+  /* palette taken from the approved mockup (navy + orange), brand navy kept */
+  --color-navy-950: #071226; --color-navy-900: #0A1A31; --color-navy-800: #0F2340; --color-navy-700: #16304F;
+  --color-line-dark: #22395A; --color-text-dark-2: #A9B7C9;
+  --color-light: #EEF2F7; --color-light-2: #E3E9F1; --color-white: #FFFFFF;
+  --color-ink: #0E1F38; --color-ink-2: #4A5B70; --color-line-light: #D3DBE6;
+  --color-accent: #F26A21; --color-accent-hover: #FF7D36; --color-accent-ink: #FFFFFF;
+  --color-focus: #FF9A5C; --color-error: #FF5A5A;
+  /* names the shared 3D module reads (base.css + mould.js) */
+  --color-paper: var(--color-navy-900); --color-muted: #8FA0B3;
+  --color-steel: #6F7C8A; --color-steel-cut: #A9B4BF; --color-plastic: #E4EAF0; --color-coolant: #4FA8FF;
+  --color-brass: #C9A15A; --color-second: #3B4756;
+  --font-display: "Onest", ui-sans-serif, system-ui, sans-serif; --font-body: "Onest", ui-sans-serif, system-ui, sans-serif;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.125rem;
+  --container: 1280px; --gutter: 40px;
+  --radius: 10px; --radius-pill: 999px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur: 200ms;
+  --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+  --z-raised: 10; --z-dropdown: 100; --z-header: 300;
+}
