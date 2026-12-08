@@ -190,6 +190,10 @@ body { background: var(--color-navy-900); color: var(--color-white); }
 @media (min-width: 87.5rem) { :root { --container: 1360px; } }   /* 1400 */
 @media (min-width: 100rem) { :root { --container: 1560px; } }    /* 1600 */
 @media (min-width: 118.75rem) { :root { --container: 1840px; } } /* 1900 */
+/* side headings stay pinned under the header until their block ends */
+@media (min-width: 64.01rem) {
+  .split > .sec__head, .cycle > .sec__head { position: sticky; top: calc(var(--hdr-h, 122px) + 32px); align-self: start; }
+}
 @media (max-width: 64rem) {
   .hdr__nav { display: none; }
   .burger { display: block; }
