@@ -206,18 +206,24 @@ function init() {
 }
 
 let api = null;
-function play(i) {
+// on: true = play, false = stop, undefined = toggle
+function play(i, on) {
   const btn = cards[i];
-  const on = btn.getAttribute('aria-pressed') === 'true';
+  if (on === undefined) on = btn.getAttribute('aria-pressed') !== 'true';
   cards.forEach((c) => c.setAttribute('aria-pressed', 'false'));
-  if (on) { host.hidden = true; api?.stop(); return; }
+  if (!on) { host.hidden = true; api?.stop(); return; }
   btn.querySelector('.cap__media').append(host);
   host.hidden = false;
   btn.setAttribute('aria-pressed', 'true');
   api ??= init();
   api?.start(i);
 }
-cards.forEach((c, i) => c.addEventListener('click', (e) => {
-  if (e.target.closest('canvas')) return; // a drag over the model is not a stop request
-  play(i);
-}));
+cards.forEach((c, i) => {
+  // mouse: play while hovered; touch and keyboard: click toggles
+  c.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') play(i, true); });
+  c.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') play(i, false); });
+  c.addEventListener('click', (e) => {
+    if (e.pointerType === 'mouse' || e.target.closest('canvas')) return; // hover already handles the mouse
+    play(i);
+  });
+});

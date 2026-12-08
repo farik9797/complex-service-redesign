@@ -116,8 +116,6 @@ body { background: var(--color-navy-900); color: var(--color-white); }
 .cap__media { position: relative; display: block; aspect-ratio: 16 / 9; }
 .cap__media img { width: 100%; height: 100%; object-fit: cover; }
 .cap__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 45%, var(--color-navy-800)); pointer-events: none; z-index: 2; }
-.cap__play { position: absolute; right: 14px; bottom: 16px; z-index: 3; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--color-white); background: color-mix(in oklab, var(--color-navy-950) 50%, transparent); }
-.cap:hover .cap__play { background: var(--color-accent); border-color: var(--color-accent); }
 .cap__t { position: absolute; left: 16px; right: 64px; bottom: 16px; z-index: 3; font-weight: 700; line-height: 1.25; }
 .cap[aria-pressed="true"] .cap__media img { visibility: hidden; }
 .caps3d { position: absolute; inset: 0; z-index: 1; }
