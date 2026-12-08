@@ -181,6 +181,10 @@ body { background: var(--color-navy-900); color: var(--color-white); }
 .totop:hover { border-color: var(--color-accent); color: var(--color-accent); }
 
 /* responsive */
+/* wide screens: container steps up, 60px from the screen edge (20 outside + 40 gutter) */
+@media (min-width: 87.5rem) { :root { --container: 1360px; } }   /* 1400 */
+@media (min-width: 100rem) { :root { --container: 1560px; } }    /* 1600 */
+@media (min-width: 118.75rem) { :root { --container: 1840px; } } /* 1900 */
 @media (max-width: 64rem) {
   .hdr__nav { display: none; }
   .burger { display: block; }
