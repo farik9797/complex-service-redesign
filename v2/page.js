@@ -25,8 +25,8 @@ document.querySelectorAll('form.form').forEach((form) => {
   const file = form.querySelector('input[type="file"]');
   const fileName = form.querySelector('.file__name');
   const fileLabel = fileName?.textContent;
-  form.addEventListener('input', (e) => { // clear the error mark as soon as a required field is filled
-    if (e.target.matches('[aria-invalid="true"]') && e.target.value.trim()) e.target.setAttribute('aria-invalid', 'false');
+  form.addEventListener('input', (e) => { // after the first submit, the error mark follows the field live
+    if (e.target.matches('[required][aria-invalid]')) e.target.setAttribute('aria-invalid', String(!e.target.value.trim()));
   });
   file?.addEventListener('change', () => { fileName.textContent = file.files[0]?.name || fileLabel; });
   form.addEventListener('submit', (e) => {
