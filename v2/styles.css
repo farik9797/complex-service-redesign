@@ -278,8 +278,10 @@ body { background: var(--color-navy-900); color: var(--color-white); }
 .faq[open] summary::after { transform: rotate(45deg); }
 .faq summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 .faq p { padding-bottom: 16px; color: var(--color-ink-2); }
-.chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 10px; padding: 0 !important; list-style: none; }
-.chips li { margin: 0 !important; padding: 16px 18px; border-radius: var(--radius); background: var(--color-white); font-weight: 700; box-shadow: 0 10px 30px -24px var(--color-ink); }
+.chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 16px; padding: 0 !important; list-style: none; }
+.chips li { margin: 0 !important; padding: 0; overflow: hidden; display: grid; align-content: start; border-radius: var(--radius); background: var(--color-white); font-weight: 700; box-shadow: 0 10px 30px -24px var(--color-ink); }
+.chips img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--color-light-2); }
+.chips span { padding: 14px 16px 16px; line-height: 1.3; }
 .chips li::marker { content: none; }
 .post--text { display: flex; flex-direction: column; justify-content: flex-start; }
 .post--text .post__b { padding: 20px 20px 22px; }

@@ -232,9 +232,34 @@ def split_head(p):
     return sentence(h1), lead, rest
 
 
+# stand-in picture by topic; first matching rule wins. shortcut: Flow stand-ins, swap for real site photos once exported
+TOPIC = [('закладн', 'cap-insert'), ('скручив', 'cap-unscrew'), ('резьб', 'cap-unscrew'), ('двух', 'cap-2k'),
+         ('2к', 'cap-2k'), ('тонкостен', 'cap-thin'), ('автомоб', 'ind-auto'), ('капот', 'ind-auto'),
+         ('салон', 'ind-auto'), ('медицин', 'ind-med'), ('фармац', 'ind-med'), ('лаборатор', 'ind-med'),
+         ('упаков', 'ind-pack'), ('тары', 'ind-pack'), ('флип', 'ind-pack'), ('выдув', 'ind-pack'),
+         ('корпус', 'ind-housing'), ('прибор', 'ind-housing'), ('электротех', 'ind-housing'),
+         ('термообр', 'step-3'), ('сталь', 'step-3'), ('сталей', 'step-3'), ('измер', 'step-4'), ('контрол', 'step-4'),
+         ('валидац', 'step-4'), ('нормал', 'step-5'), ('поставк', 'step-5'), ('сборк', 'step-5'),
+         ('проектир', 'step-1'), ('чертёж', 'step-1'), ('задание', 'step-1'), ('фрезер', 'step-2'),
+         ('токар', 'step-2'), ('шлиф', 'step-2'), ('сверл', 'step-2'), ('полиров', 'step-2'),
+         ('электрод', 'step-2'), ('эрози', 'step-2'), ('ээо', 'step-2'), ('дефект', 'step-6'),
+         ('текстур', 'step-6'), ('кейс', 'step-6')]
+SPARE = ['production', 'step-2', 'step-6', 'step-1', 'step-4', 'ind-custom']
+
+
+def topic_pic(text, i):
+    t = text.lower()
+    return next((pic for key, pic in TOPIC if key in t), SPARE[i % len(SPARE)])
+
+
 def chips(rest, base):
     """A page that is only a list of headings (Производство, Возможности) reads better as a card list."""
-    return '<ul class="chips">' + ''.join(f'<li>{E(sentence(b[1]))}</li>' for b in rest) + '</ul>'
+    pics = [topic_pic(b[1], i) for i, b in enumerate(rest)]
+    pics = [p if p not in pics[:i] else None for i, p in enumerate(pics)]  # a picture only once per block
+    spare = iter(x for x in SPARE + ['step-3', 'step-5', 'hero-bg', 'ind-housing'] if x not in pics)
+    items = [f'<li><img src="{base}img/{p or next(spare)}.webp" alt="" loading="lazy"><span>{E(sentence(b[1]))}</span></li>'
+             for p, b in zip(pics, rest)]
+    return '<ul class="chips">' + ''.join(items) + '</ul>'
 
 
 def inner(p):
@@ -276,9 +301,10 @@ def dmy(iso):
     return f'{d}.{m}.{y}'
 
 
-def post_card(x, base, img=True):
+def post_card(x, base, img=True, i=0):
     num = next((n for n, pth in ARTICLES.items() if pth == x['path']), None)
-    pic = f'<img src="{base}img/{COVER[num]}.webp" alt="" loading="lazy">' if img and num else ''
+    src = COVER[num] if num else topic_pic(x['title'], i)
+    pic = f'<img src="{base}img/{src}.webp" alt="" loading="lazy">' if img else ''
     return (f'<li><a class="post{"" if pic else " post--text"}" href="{href(x["path"], base)}">{pic}<span class="post__b">'
             f'<time datetime="{x["date"]}">{dmy(x["date"])}</time><span>{E(x["title"])}</span></span></a></li>')
 
@@ -295,7 +321,7 @@ def blog(p):
 </section>
 <section class="sec sec--light">
   <div class="container">
-    <ul class="posts posts--all">{"".join(post_card(x, base, img=False) for x in POSTS)}</ul>
+    <ul class="posts posts--all">{"".join(post_card(x, base, i=i) for i, x in enumerate(POSTS))}</ul>
   </div>
 </section>
 {CTA}'''
