@@ -47,8 +47,10 @@ PIC = {'/proektirovanie-pressform/': REAL['step-1'], '/izgotovlenie-pressform/':
        '/litjo/': REAL['step-6'], '/proizvodstvo/': REAL['production'], '/avtomobilnaja/': REAL['ind-auto'],
        '/korpusnye-izdelija/': REAL['ind-housing'], '/medecina/': REAL['ind-med'], '/upakovka/': REAL['ind-pack'],
        '/customru/': REAL['ind-custom'], '/vozmozhnosti/': ph('/litjo/', 2), '/about/': REAL['hero-bg']}
+# H1 where the live page has none and its first heading is a section name (approved by the client side)
+H1 = {'/proizvodstvo/': 'Производство пресс-форм'}
 # card list pages: photo per heading, in heading order
-CHIP_PICS = {'/proizvodstvo/': [ph('/proizvodstvo/', i) for i in (13, 2, 4, 18, 5, 6, 24, 8, 25)],
+CHIP_PICS = {'/proizvodstvo/': [ph('/proizvodstvo/', i) for i in (0, 13, 2, 4, 18, 5, 6, 24, 8, 25)],
              '/vozmozhnosti/': [REAL[k] for k in ('cap-thin', 'cap-insert', 'cap-unscrew', 'cap-2k')]}
 # example articles built locally (draft number → path); every other post links to the live site
 ARTICLES = {52: '/cikl-litya-vremya-i-sokrashchenie/', 51: '/vytalkivanie-detali-iz-press-formy/',
@@ -242,7 +244,7 @@ def aside(path, base):
 def split_head(p):
     """H1 + lead + remaining blocks. Headings before the H1 on the live page are section labels: dropped."""
     blocks = [b if not (b[0].startswith('h') and len(b[1]) > 120) else ['p', *b[1:]] for b in p['blocks']]
-    h1 = p['h1'][0] if p['h1'] else next((b[1] for b in blocks if b[0].startswith('h')), None)
+    h1 = H1.get(p['path']) or (p['h1'][0] if p['h1'] else next((b[1] for b in blocks if b[0].startswith('h')), None))
     if not h1 or len(h1) > 80:
         h1 = LABEL[p['path']]
     i = next((k for k, b in enumerate(blocks) if b[0].startswith('h') and b[1] == h1), -1)
