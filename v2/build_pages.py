@@ -327,6 +327,7 @@ def inner(p):
     body = chips([b for b in rest if b[0].startswith('h')], base, CHIP_PICS.get(path)) if only_heads else text
     if path == '/about/':  # the live page shows customer logos under this heading
         body = body.replace('<h2>Наши заказчики</h2>', '<h2>Наши заказчики</h2>' + logos(base))
+        body = body.replace('IS0 9001', 'ISO 9001')  # zero instead of O on the live page; fix approved for the prototype
         cert = f'{base}img/{ph("/about/", 0)}.webp'  # ISO 9001 certificate from the live page
         body = re.sub(r'(<p>Система качества.*?</p>)', lambda m: f'<div class="iso">{m.group(1)}<a href="{cert}" target="_blank" rel="noopener">'
                       f'<img src="{cert}" alt="Сертификат ISO 9001:2015 ПК «Комплекс-Сервис»" loading="lazy" width="670" height="1667"></a></div>', body, count=1)
