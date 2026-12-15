@@ -1,0 +1,879 @@
+{
+ "pageImgs": {
+  "/proektirovanie-pressform/": [
+   "https://complex-service.com/wp-content/uploads/2021/12/20211227_150251-scaled.jpg"
+  ],
+  "/izgotovlenie-pressform/": [
+   "https://complex-service.com/wp-content/uploads/2021/12/20211224_145714-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211227_130619-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211227_130144-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211210_132244-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211223_103557-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211227_130233-scaled.jpg"
+  ],
+  "/zakupki/": [
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_134209-scaled.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_134204-scaled.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_134035-scaled.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_134012-scaled.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_133949-scaled.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_133944-scaled.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_133833-scaled.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_133845-scaled.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_133856-scaled.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_133916-scaled.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_133925-scaled.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/20211229_133903-scaled.webp"
+  ],
+  "/termoobrabotka/": [
+   "https://complex-service.com/wp-content/uploads/2021/12/20211227_112708.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211227_112723-scaled.jpg"
+  ],
+  "/izmerenie/": [
+   "https://complex-service.com/wp-content/uploads/2021/12/20211129_121851-710x375.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211129_142611-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211227_125510-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211227_125521-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211227_125602-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211129_110020-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211129_121851-scaled.jpg"
+  ],
+  "/litjo/": [
+   "https://complex-service.com/wp-content/uploads/2021/06/6-1030x695.png",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211227_125736.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211227_125750.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/06/6.png"
+  ],
+  "/proizvodstvo/": [
+   "https://complex-service.com/wp-content/uploads/2021/12/20211130_110130-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211129_125437-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/electrodef.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211126_142730-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/02/edm.webp",
+   "https://complex-service.com/wp-content/uploads/2021/12/kruglaja-shlifovka.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/glubokoe-sverlenie.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211129_142611-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/02/polyshing-1030x579.webp",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211223_142753-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211220_145056-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/wemas-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/dmu50-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/dmu50-1-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211221_122652-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211221_122721-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/integral.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/mitsubishi.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/mitsubishiedm.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/mistsubishi2-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/ba24-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/mv2400r-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/shlifovka2.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/sverlenie.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211129_110020-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/sborka-press-form.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/sborka-form.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/02/polyshing.webp"
+  ],
+  "/avtomobilnaja/": [
+   "https://complex-service.com/wp-content/uploads/2021/12/20211229_154800.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211229_154642.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/12.webp",
+   "https://complex-service.com/wp-content/uploads/2021/10/468.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211229_154211.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/11.webp",
+   "https://complex-service.com/wp-content/uploads/2021/10/1258.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/10/img_2468-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/9.webp",
+   "https://complex-service.com/wp-content/uploads/2021/10/img_2564-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/10/img_2566.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/10.webp",
+   "https://complex-service.com/wp-content/uploads/2021/10/q123.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211229_153831.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/5.webp",
+   "https://complex-service.com/wp-content/uploads/2021/10/img_2472-scaled.jpg"
+  ],
+  "/korpusnye-izdelija/": [
+   "https://complex-service.com/wp-content/uploads/2021/10/img_2746-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/10/1q.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/10/img_2732-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211229_153420.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_130058-1.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_130140.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_130320.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_125124.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_125151.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_125710.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_125650.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_125730.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_130211.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_125447.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_125051.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_125017.jpg"
+  ],
+  "/medecina/": [
+   "https://complex-service.com/wp-content/uploads/2021/10/img_2563.jpg",
+   "https://complex-service.com/wp-content/uploads/2022/01/20220110_130543.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/10/img_2715-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211229_154709.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/10/img_2813-scaled.jpg"
+  ],
+  "/upakovka/": [
+   "https://complex-service.com/wp-content/uploads/2021/12/img_1706.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/img_1707.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/img_1708.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/img_1712.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/img_1716.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211229_153120.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211229_153246-scaled.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/12/20211229_153605.jpg"
+  ],
+  "/customru/": [
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_113815.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_113950.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_114031.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_114101.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_114123.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_114806.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_114931.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_115051.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_115206.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_115509.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_115857.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_120458.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_120740.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/20220211_121423.webp"
+  ],
+  "/vozmozhnosti/": [
+   "https://complex-service.com/wp-content/uploads/2022/01/1.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/2.webp",
+   "https://complex-service.com/wp-content/uploads/2022/01/unscrewing.webp",
+   "https://complex-service.com/wp-content/uploads/2022/02/two-colors.webp"
+  ],
+  "/about/": [
+   "https://complex-service.com/wp-content/uploads/2024/08/sertifikat-gibv-0040-qc2024_vectorized.jpg",
+   "https://complex-service.com/wp-content/uploads/2021/10/hem.png",
+   "https://complex-service.com/wp-content/uploads/2021/10/full_jgpzl3kp.png",
+   "https://complex-service.com/wp-content/uploads/2021/10/photo_2021-10-28_13-04-34-e1635423351437.jpg",
+   "https://complex-service.com/wp-content/uploads/2026/08/image2.png",
+   "https://complex-service.com/wp-content/uploads/2026/08/image3-705x470.jpeg",
+   "https://complex-service.com/wp-content/uploads/2026/08/image5-705x229.jpeg",
+   "https://complex-service.com/wp-content/uploads/2026/08/image7.png",
+   "https://complex-service.com/wp-content/uploads/2026/08/image8-705x240.png",
+   "https://complex-service.com/wp-content/uploads/2026/08/image9-e1787209589677.jpeg",
+   "https://complex-service.com/wp-content/uploads/2026/08/image10-705x279.png",
+   "https://complex-service.com/wp-content/uploads/2026/08/image11.jpeg",
+   "https://complex-service.com/wp-content/uploads/2026/08/image12-705x390.png",
+   "https://complex-service.com/wp-content/uploads/2026/08/image15-705x396.jpeg",
+   "https://complex-service.com/wp-content/uploads/2026/08/image4.png"
+  ],
+  "/contacty/": [
+   "https://complex-service.com/wp-content/uploads/2021/05/image.png",
+   "https://complex-service.com/wp-content/uploads/2024/05/viber.png",
+   "https://complex-service.com/wp-content/uploads/2024/05/telegram.png",
+   "https://complex-service.com/wp-content/uploads/2024/05/whatsapp-80x80.png"
+  ],
+  "/": []
+ },
+ "map": {
+  "https://complex-service.com/wp-content/uploads/2021/12/20211227_150251-scaled.jpg": {
+   "file": "20211227-150251-scaled-6d9b34.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211224_145714-scaled.jpg": {
+   "file": "20211224-145714-scaled-f56d26.webp",
+   "w": 1400,
+   "h": 880
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211227_130619-scaled.jpg": {
+   "file": "20211227-130619-scaled-d8a66a.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211227_130144-scaled.jpg": {
+   "file": "20211227-130144-scaled-9744a9.webp",
+   "w": 1400,
+   "h": 859
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211210_132244-scaled.jpg": {
+   "file": "20211210-132244-scaled-6f0dda.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211223_103557-scaled.jpg": {
+   "file": "20211223-103557-scaled-022db8.webp",
+   "w": 1400,
+   "h": 913
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211227_130233-scaled.jpg": {
+   "file": "20211227-130233-scaled-d36420.webp",
+   "w": 1400,
+   "h": 642
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_134209-scaled.webp": {
+   "file": "20211229-134209-scaled-48bd5e.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_134204-scaled.webp": {
+   "file": "20211229-134204-scaled-5c11ec.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_134035-scaled.webp": {
+   "file": "20211229-134035-scaled-577153.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_134012-scaled.webp": {
+   "file": "20211229-134012-scaled-2f84b3.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_133949-scaled.webp": {
+   "file": "20211229-133949-scaled-2aeb51.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_133944-scaled.webp": {
+   "file": "20211229-133944-scaled-0750c3.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_133833-scaled.webp": {
+   "file": "20211229-133833-scaled-68a475.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_133845-scaled.webp": {
+   "file": "20211229-133845-scaled-7ff37c.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_133856-scaled.webp": {
+   "file": "20211229-133856-scaled-85913d.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_133916-scaled.webp": {
+   "file": "20211229-133916-scaled-9ece6e.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_133925-scaled.webp": {
+   "file": "20211229-133925-scaled-f2ba02.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20211229_133903-scaled.webp": {
+   "file": "20211229-133903-scaled-8ed2e7.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211227_112708.jpg": {
+   "file": "20211227-112708-2ae988.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211227_112723-scaled.jpg": {
+   "file": "20211227-112723-scaled-47f629.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211129_121851-710x375.jpg": {
+   "file": "20211129-121851-710x375-b2d12a.webp",
+   "w": 710,
+   "h": 375
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211129_142611-scaled.jpg": {
+   "file": "20211129-142611-scaled-7eeb82.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211227_125510-scaled.jpg": {
+   "file": "20211227-125510-scaled-c880ba.webp",
+   "w": 1400,
+   "h": 2487
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211227_125521-scaled.jpg": {
+   "file": "20211227-125521-scaled-7b5d24.webp",
+   "w": 1400,
+   "h": 2487
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211227_125602-scaled.jpg": {
+   "file": "20211227-125602-scaled-11d263.webp",
+   "w": 1400,
+   "h": 2487
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211129_110020-scaled.jpg": {
+   "file": "20211129-110020-scaled-0944a3.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211129_121851-scaled.jpg": {
+   "file": "20211129-121851-scaled-70fc75.webp",
+   "w": 1400,
+   "h": 2487
+  },
+  "https://complex-service.com/wp-content/uploads/2021/06/6-1030x695.png": {
+   "file": "6-1030x695-dab811.webp",
+   "w": 1030,
+   "h": 695
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211227_125736.jpg": {
+   "file": "20211227-125736-068391.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211227_125750.jpg": {
+   "file": "20211227-125750-81c136.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/06/6.png": {
+   "file": "6-932e2a.webp",
+   "w": 1331,
+   "h": 898
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211130_110130-scaled.jpg": {
+   "file": "20211130-110130-scaled-76f527.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211129_125437-scaled.jpg": {
+   "file": "20211129-125437-scaled-a075a2.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/electrodef.jpg": {
+   "file": "electrodef-cd4a55.webp",
+   "w": 1400,
+   "h": 862
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211126_142730-scaled.jpg": {
+   "file": "20211126-142730-scaled-720ba9.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/edm.webp": {
+   "file": "edm-d40307.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/kruglaja-shlifovka.jpg": {
+   "file": "kruglaja-shlifovka-29666b.webp",
+   "w": 1280,
+   "h": 720
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/glubokoe-sverlenie.jpg": {
+   "file": "glubokoe-sverlenie-50cb76.webp",
+   "w": 1280,
+   "h": 720
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/polyshing-1030x579.webp": {
+   "file": "polyshing-1030x579-6b84a1.webp",
+   "w": 1030,
+   "h": 579
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211223_142753-scaled.jpg": {
+   "file": "20211223-142753-scaled-cdffd9.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211220_145056-scaled.jpg": {
+   "file": "20211220-145056-scaled-8e0afa.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/wemas-scaled.jpg": {
+   "file": "wemas-scaled-b15ac4.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/dmu50-scaled.jpg": {
+   "file": "dmu50-scaled-08b0f5.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/dmu50-1-scaled.jpg": {
+   "file": "dmu50-1-scaled-82cd0b.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211221_122652-scaled.jpg": {
+   "file": "20211221-122652-scaled-c29d77.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211221_122721-scaled.jpg": {
+   "file": "20211221-122721-scaled-f919ef.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/integral.jpg": {
+   "file": "integral-7b3e0e.webp",
+   "w": 1280,
+   "h": 721
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/mitsubishi.jpg": {
+   "file": "mitsubishi-b88e5e.webp",
+   "w": 1280,
+   "h": 674
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/mitsubishiedm.jpg": {
+   "file": "mitsubishiedm-d4e458.webp",
+   "w": 1280,
+   "h": 815
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/mistsubishi2-scaled.jpg": {
+   "file": "mistsubishi2-scaled-bf62f7.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/ba24-scaled.jpg": {
+   "file": "ba24-scaled-3134b6.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/mv2400r-scaled.jpg": {
+   "file": "mv2400r-scaled-3cee70.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/shlifovka2.jpg": {
+   "file": "shlifovka2-da761f.webp",
+   "w": 1280,
+   "h": 740
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/sverlenie.jpg": {
+   "file": "sverlenie-3942a2.webp",
+   "w": 1280,
+   "h": 720
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/sborka-press-form.jpg": {
+   "file": "sborka-press-form-8b7e28.webp",
+   "w": 1280,
+   "h": 720
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/sborka-form.jpg": {
+   "file": "sborka-form-eef224.webp",
+   "w": 1280,
+   "h": 720
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/polyshing.webp": {
+   "file": "polyshing-9c1ffb.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211229_154800.jpg": {
+   "file": "20211229-154800-d47ebb.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211229_154642.jpg": {
+   "file": "20211229-154642-57b14c.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/12.webp": {
+   "file": "12-dff37d.webp",
+   "w": 1400,
+   "h": 1867
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/468.jpg": {
+   "file": "468-85ce37.webp",
+   "w": 1024,
+   "h": 768
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211229_154211.jpg": {
+   "file": "20211229-154211-c97016.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/11.webp": {
+   "file": "11-eaf86c.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/1258.jpg": {
+   "file": "1258-d52eb6.webp",
+   "w": 1024,
+   "h": 768
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/img_2468-scaled.jpg": {
+   "file": "img-2468-scaled-150200.webp",
+   "w": 1400,
+   "h": 780
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/9.webp": {
+   "file": "9-e683fc.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/img_2564-scaled.jpg": {
+   "file": "img-2564-scaled-292a0a.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/img_2566.jpg": {
+   "file": "img-2566-c00f1a.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/10.webp": {
+   "file": "10-7c5f79.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/q123.jpg": {
+   "file": "q123-f1920a.webp",
+   "w": 1024,
+   "h": 768
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211229_153831.jpg": {
+   "file": "20211229-153831-df82af.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/5.webp": {
+   "file": "5-5e07e6.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/img_2472-scaled.jpg": {
+   "file": "img-2472-scaled-5dbc39.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/img_2746-scaled.jpg": {
+   "file": "img-2746-scaled-522e8a.webp",
+   "w": 1400,
+   "h": 1146
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/1q.jpg": {
+   "file": "1q-bdd873.webp",
+   "w": 1024,
+   "h": 637
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/img_2732-scaled.jpg": {
+   "file": "img-2732-scaled-26bbfa.webp",
+   "w": 1400,
+   "h": 1169
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211229_153420.jpg": {
+   "file": "20211229-153420-64cd14.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_130058-1.jpg": {
+   "file": "20220110-130058-1-886c35.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_130140.jpg": {
+   "file": "20220110-130140-a7cac3.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_130320.jpg": {
+   "file": "20220110-130320-6ddb0f.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_125124.jpg": {
+   "file": "20220110-125124-f7e314.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_125151.jpg": {
+   "file": "20220110-125151-41cf11.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_125710.jpg": {
+   "file": "20220110-125710-82fa6b.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_125650.jpg": {
+   "file": "20220110-125650-e043dd.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_125730.jpg": {
+   "file": "20220110-125730-1ab210.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_130211.jpg": {
+   "file": "20220110-130211-c83293.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_125447.jpg": {
+   "file": "20220110-125447-d53a69.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_125051.jpg": {
+   "file": "20220110-125051-14d1cf.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_125017.jpg": {
+   "file": "20220110-125017-cb2bae.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/img_2563.jpg": {
+   "file": "img-2563-9bc35b.webp",
+   "w": 1073,
+   "h": 883
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/20220110_130543.jpg": {
+   "file": "20220110-130543-c51e93.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/img_2715-scaled.jpg": {
+   "file": "img-2715-scaled-f72a2e.webp",
+   "w": 1400,
+   "h": 941
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211229_154709.jpg": {
+   "file": "20211229-154709-3f0af4.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/img_2813-scaled.jpg": {
+   "file": "img-2813-scaled-217fa5.webp",
+   "w": 1400,
+   "h": 1239
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/img_1706.jpg": {
+   "file": "img-1706-20f844.webp",
+   "w": 1024,
+   "h": 687
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/img_1707.jpg": {
+   "file": "img-1707-6baada.webp",
+   "w": 835,
+   "h": 768
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/img_1708.jpg": {
+   "file": "img-1708-316018.webp",
+   "w": 1024,
+   "h": 743
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/img_1712.jpg": {
+   "file": "img-1712-e2f4bc.webp",
+   "w": 1024,
+   "h": 659
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/img_1716.jpg": {
+   "file": "img-1716-24caf1.webp",
+   "w": 1024,
+   "h": 749
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211229_153120.jpg": {
+   "file": "20211229-153120-20bdf6.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211229_153246-scaled.jpg": {
+   "file": "20211229-153246-scaled-efcd5c.webp",
+   "w": 1400,
+   "h": 1867
+  },
+  "https://complex-service.com/wp-content/uploads/2021/12/20211229_153605.jpg": {
+   "file": "20211229-153605-81cc5c.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_113815.webp": {
+   "file": "20220211-113815-e8a083.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_113950.webp": {
+   "file": "20220211-113950-c815e3.webp",
+   "w": 1400,
+   "h": 920
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_114031.webp": {
+   "file": "20220211-114031-1e0b40.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_114101.webp": {
+   "file": "20220211-114101-6d1b54.webp",
+   "w": 1400,
+   "h": 881
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_114123.webp": {
+   "file": "20220211-114123-5cf085.webp",
+   "w": 1400,
+   "h": 973
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_114806.webp": {
+   "file": "20220211-114806-29ef7a.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_114931.webp": {
+   "file": "20220211-114931-3c2721.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_115051.webp": {
+   "file": "20220211-115051-4f1edd.webp",
+   "w": 1400,
+   "h": 1867
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_115206.webp": {
+   "file": "20220211-115206-6e7a07.webp",
+   "w": 1400,
+   "h": 1111
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_115509.webp": {
+   "file": "20220211-115509-aed9cb.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_115857.webp": {
+   "file": "20220211-115857-d2b80c.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_120458.webp": {
+   "file": "20220211-120458-b6fd36.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_120740.webp": {
+   "file": "20220211-120740-e1db1e.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/20220211_121423.webp": {
+   "file": "20220211-121423-1c6c9b.webp",
+   "w": 1400,
+   "h": 1867
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/1.webp": {
+   "file": "1-f0c677.webp",
+   "w": 960,
+   "h": 540
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/2.webp": {
+   "file": "2-8a143c.webp",
+   "w": 1280,
+   "h": 960
+  },
+  "https://complex-service.com/wp-content/uploads/2022/01/unscrewing.webp": {
+   "file": "unscrewing-128e7b.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2022/02/two-colors.webp": {
+   "file": "two-colors-2d51cd.webp",
+   "w": 1400,
+   "h": 788
+  },
+  "https://complex-service.com/wp-content/uploads/2024/08/sertifikat-gibv-0040-qc2024_vectorized.jpg": {
+   "file": "sertifikat-gibv-0040-qc2024-vectorized-221457.webp",
+   "w": 670,
+   "h": 1667
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/hem.png": {
+   "file": "hem-24cde0.webp",
+   "w": 176,
+   "h": 61
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/full_jgpzl3kp.png": {
+   "file": "full-jgpzl3kp-eb3edd.webp",
+   "w": 500,
+   "h": 77
+  },
+  "https://complex-service.com/wp-content/uploads/2021/10/photo_2021-10-28_13-04-34-e1635423351437.jpg": {
+   "file": "photo-2021-10-28-13-04-34-e1635423351437-996a45.webp",
+   "w": 150,
+   "h": 103
+  },
+  "https://complex-service.com/wp-content/uploads/2026/08/image2.png": {
+   "file": "image2-cae03d.webp",
+   "w": 217,
+   "h": 94
+  },
+  "https://complex-service.com/wp-content/uploads/2026/08/image3-705x470.jpeg": {
+   "file": "image3-705x470-25dc5c.webp",
+   "w": 705,
+   "h": 470
+  },
+  "https://complex-service.com/wp-content/uploads/2026/08/image5-705x229.jpeg": {
+   "file": "image5-705x229-1b8637.webp",
+   "w": 705,
+   "h": 229
+  },
+  "https://complex-service.com/wp-content/uploads/2026/08/image7.png": {
+   "file": "image7-3b9b4e.webp",
+   "w": 640,
+   "h": 640
+  },
+  "https://complex-service.com/wp-content/uploads/2026/08/image8-705x240.png": {
+   "file": "image8-705x240-fb5efa.webp",
+   "w": 705,
+   "h": 240
+  },
+  "https://complex-service.com/wp-content/uploads/2026/08/image9-e1787209589677.jpeg": {
+   "file": "image9-e1787209589677-a7f4ff.webp",
+   "w": 300,
+   "h": 372
+  },
+  "https://complex-service.com/wp-content/uploads/2026/08/image10-705x279.png": {
+   "file": "image10-705x279-813221.webp",
+   "w": 705,
+   "h": 279
+  },
+  "https://complex-service.com/wp-content/uploads/2026/08/image11.jpeg": {
+   "file": "image11-7d4022.webp",
+   "w": 500,
+   "h": 333
+  },
+  "https://complex-service.com/wp-content/uploads/2026/08/image12-705x390.png": {
+   "file": "image12-705x390-c64cf6.webp",
+   "w": 705,
+   "h": 390
+  },
+  "https://complex-service.com/wp-content/uploads/2026/08/image15-705x396.jpeg": {
+   "file": "image15-705x396-ee1fe9.webp",
+   "w": 705,
+   "h": 396
+  },
+  "https://complex-service.com/wp-content/uploads/2026/08/image4.png": {
+   "file": "image4-7ecdd5.webp",
+   "w": 399,
+   "h": 179
+  },
+  "https://complex-service.com/wp-content/uploads/2021/05/image.png": {
+   "file": "image-79aeee.webp",
+   "w": 600,
+   "h": 200
+  },
+  "https://complex-service.com/wp-content/uploads/2024/05/viber.png": {
+   "file": "viber-0b2341.webp",
+   "w": 215,
+   "h": 215
+  },
+  "https://complex-service.com/wp-content/uploads/2024/05/telegram.png": {
+   "file": "telegram-15548a.webp",
+   "w": 215,
+   "h": 215
+  },
+  "https://complex-service.com/wp-content/uploads/2024/05/whatsapp-80x80.png": {
+   "file": "whatsapp-80x80-6de417.webp",
+   "w": 80,
+   "h": 80
+  }
+ }
+}

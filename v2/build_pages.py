@@ -24,11 +24,32 @@ INDUSTRIES = [('/avtomobilnaja/', 'Автомобилестроение'), ('/ko
 SECTION = {**{p: ('Решения', SOLUTIONS) for p, _ in SOLUTIONS}, **{p: ('Направления', INDUSTRIES) for p, _ in INDUSTRIES}}
 LABEL = dict(SOLUTIONS + INDUSTRIES, **{'/proizvodstvo/': 'Производство', '/vozmozhnosti/': 'Возможности',
                                         '/about/': 'О компании', '/blog/': 'Блог', '/contacty/': 'Контакты'})
-# stand-in pictures (Flow renders) until the client's photos are exported; swap per page here
-PIC = {'/proektirovanie-pressform/': 'step-1', '/izgotovlenie-pressform/': 'step-2', '/zakupki/': 'step-5',
-       '/termoobrabotka/': 'step-3', '/izmerenie/': 'step-4', '/litjo/': 'step-6', '/proizvodstvo/': 'production',
-       '/avtomobilnaja/': 'ind-auto', '/korpusnye-izdelija/': 'ind-housing', '/medecina/': 'ind-med',
-       '/upakovka/': 'ind-pack', '/customru/': 'ind-custom', '/vozmozhnosti/': 'cap-thin', '/about/': 'hero-bg'}
+# real photos from the live site, decoded from _src/pack/cs-photos.json into img/site/ (map: img/site/_map.json)
+SITE = json.loads((ROOT / 'img/site/_map.json').read_text())
+
+
+def ph(path, i):
+    """i-th photo of a live page, as an img/ stem."""
+    return 'site/' + SITE['map'][SITE['pageImgs'][path][i]]['file'][:-5]
+
+
+# Flow stand-in → real photo; used by the homepage, topic pictures and spare pools
+REAL = {'step-1': ph('/proektirovanie-pressform/', 0), 'step-2': ph('/proizvodstvo/', 12),
+        'step-3': ph('/termoobrabotka/', 0), 'step-4': ph('/izmerenie/', 5), 'step-5': ph('/zakupki/', 0),
+        'step-6': ph('/litjo/', 1), 'production': ph('/proizvodstvo/', 14),
+        'ind-auto': ph('/avtomobilnaja/', 0), 'ind-housing': ph('/korpusnye-izdelija/', 0),
+        'ind-med': ph('/medecina/', 1), 'ind-pack': ph('/upakovka/', 3), 'ind-custom': ph('/customru/', 1),
+        'cap-thin': ph('/vozmozhnosti/', 0), 'cap-insert': ph('/vozmozhnosti/', 1),
+        'cap-unscrew': ph('/vozmozhnosti/', 2), 'cap-2k': ph('/vozmozhnosti/', 3), 'hero-bg': ph('/proizvodstvo/', 15)}
+# page hero photo
+PIC = {'/proektirovanie-pressform/': REAL['step-1'], '/izgotovlenie-pressform/': ph('/izgotovlenie-pressform/', 1),
+       '/zakupki/': REAL['step-5'], '/termoobrabotka/': REAL['step-3'], '/izmerenie/': REAL['step-4'],
+       '/litjo/': REAL['step-6'], '/proizvodstvo/': REAL['production'], '/avtomobilnaja/': REAL['ind-auto'],
+       '/korpusnye-izdelija/': REAL['ind-housing'], '/medecina/': REAL['ind-med'], '/upakovka/': REAL['ind-pack'],
+       '/customru/': REAL['ind-custom'], '/vozmozhnosti/': ph('/litjo/', 2), '/about/': REAL['hero-bg']}
+# card list pages: photo per heading, in heading order
+CHIP_PICS = {'/proizvodstvo/': [ph('/proizvodstvo/', i) for i in (13, 2, 4, 18, 5, 6, 24, 8, 25)],
+             '/vozmozhnosti/': [REAL[k] for k in ('cap-thin', 'cap-insert', 'cap-unscrew', 'cap-2k')]}
 # example articles built locally (draft number → path); every other post links to the live site
 ARTICLES = {52: '/cikl-litya-vremya-i-sokrashchenie/', 51: '/vytalkivanie-detali-iz-press-formy/',
             49: '/litniki-press-formy-tipy-tochka-vpuska/'}
@@ -249,17 +270,38 @@ SPARE = ['production', 'step-2', 'step-6', 'step-1', 'step-4', 'ind-custom']
 
 def topic_pic(text, i):
     t = text.lower()
-    return next((pic for key, pic in TOPIC if key in t), SPARE[i % len(SPARE)])
+    return REAL[next((pic for key, pic in TOPIC if key in t), SPARE[i % len(SPARE)])]
 
 
-def chips(rest, base):
+def chips(rest, base, fixed=None):
     """A page that is only a list of headings (Производство, Возможности) reads better as a card list."""
-    pics = [topic_pic(b[1], i) for i, b in enumerate(rest)]
+    pics = fixed if fixed and len(fixed) == len(rest) else [topic_pic(b[1], i) for i, b in enumerate(rest)]
     pics = [p if p not in pics[:i] else None for i, p in enumerate(pics)]  # a picture only once per block
-    spare = iter(x for x in SPARE + ['step-3', 'step-5', 'hero-bg', 'ind-housing'] if x not in pics)
+    spare = iter(REAL[x] for x in SPARE + ['step-3', 'step-5', 'hero-bg', 'ind-housing'] if REAL[x] not in pics)
     items = [f'<li><img src="{base}img/{p or next(spare)}.webp" alt="" loading="lazy"><span>{E(sentence(b[1]))}</span></li>'
              for p, b in zip(pics, rest)]
     return '<ul class="chips">' + ''.join(items) + '</ul>'
+
+
+def gallery(path, base, body):
+    """The page's own photos from the live site that the hero and cards don't already show."""
+    if path in ('/about/', '/contacty/'):  # customer logos, certificate, messenger icons: not photos
+        return ''
+    seen, items = {PIC.get(path)}, []
+    for u in SITE['pageImgs'].get(path, []):
+        m, stem = SITE['map'][u], ph(path, SITE['pageImgs'][path].index(u))
+        if m['w'] < 600 or stem in seen or f'img/{stem}.webp' in body:
+            continue
+        seen.add(stem)
+        items.append(f'<li><img src="{base}img/{stem}.webp" alt="" loading="lazy" width="{m["w"]}" height="{m["h"]}"></li>')
+    if len(items) < 2:
+        return ''
+    return f'''<section class="sec sec--tight">
+  <div class="container">
+    <h2 class="rel__h">Фото</h2>
+    <ul class="gal">{''.join(items)}</ul>
+  </div>
+</section>'''
 
 
 def inner(p):
@@ -268,7 +310,7 @@ def inner(p):
     trail = [(SECTION[path][0], SECTION[path][1][0][0]), (h1, path)] if path in SECTION else [(h1, path)]
     only_heads = rest and all(b[0].startswith('h') for b in rest if b[0] not in ('video', 'img'))
     text, faq = ('', None) if only_heads else prose(rest, base)
-    body = chips([b for b in rest if b[0].startswith('h')], base) if only_heads else text
+    body = chips([b for b in rest if b[0].startswith('h')], base, CHIP_PICS.get(path)) if only_heads else text
     content = f'''<section class="phero">
   <div class="container phero__in">
     <div class="phero__text">
@@ -286,6 +328,7 @@ def inner(p):
     {aside(path, base)}
   </div>
 </section>""" if body.strip() else ''}
+{gallery(path, base, body)}
 {related(path, base)}
 {CTA}'''
     return page(path, p['seoTitle'], p.get('desc'), content,
