@@ -49,6 +49,7 @@ PIC = {'/proektirovanie-pressform/': REAL['step-1'], '/izgotovlenie-pressform/':
        '/customru/': REAL['ind-custom'], '/vozmozhnosti/': ph('/litjo/', 2), '/about/': REAL['hero-bg']}
 # H1 where the live page has none and its first heading is a section name (approved by the client side)
 H1 = {'/proizvodstvo/': 'Производство пресс-форм'}
+LEAD_IN_BODY = {'/proizvodstvo/'}
 # card list pages: photo per heading, in heading order
 CHIP_PICS = {'/proizvodstvo/': [ph('/proizvodstvo/', i) for i in (0, 13, 2, 4, 18, 5, 6, 24, 8, 25)],
              '/vozmozhnosti/': [REAL[k] for k in ('cap-thin', 'cap-insert', 'cap-unscrew', 'cap-2k')]}
@@ -313,6 +314,8 @@ def inner(p):
     only_heads = rest and all(b[0].startswith('h') for b in rest if b[0] not in ('video', 'img'))
     text, faq = ('', None) if only_heads else prose(rest, base)
     body = chips([b for b in rest if b[0].startswith('h')], base, CHIP_PICS.get(path)) if only_heads else text
+    if path in LEAD_IN_BODY and lead:  # long intro reads better above the cards than in the hero
+        body, lead = f'<p>{inline(lead[1], lead[2] if len(lead) > 2 else None, base)}</p>' + body, None
     content = f'''<section class="phero">
   <div class="container phero__in">
     <div class="phero__text">
