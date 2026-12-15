@@ -307,6 +307,17 @@ def gallery(path, base, body):
 </section>'''
 
 
+# customer logos on the live /about/ page: photo index → name as written on the logo
+LOGOS = [(1, 'hem'), (2, 'Аргус-Спектр'), (3, 'Polyefir'), (4, 'Альпина Пласт'), (5, 'Силтэк'), (6, 'DKC'),
+         (7, 'Эфферон'), (8, 'Громин'), (9, 'ЕКТ'), (10, 'Frebor'), (11, 'Логотип заказчика'),
+         (12, 'Белита-Витэкс'), (13, 'АвтоВАЗ'), (14, 'AVAR')]
+
+
+def logos(base):
+    return '<ul class="logos">' + ''.join(
+        f'<li><img src="{base}img/{ph("/about/", i)}.webp" alt="{E(n)}" loading="lazy"></li>' for i, n in LOGOS) + '</ul>'
+
+
 def inner(p):
     base, path = '../', p['path']
     h1, lead, rest = split_head(p)
@@ -314,6 +325,8 @@ def inner(p):
     only_heads = rest and all(b[0].startswith('h') for b in rest if b[0] not in ('video', 'img'))
     text, faq = ('', None) if only_heads else prose(rest, base)
     body = chips([b for b in rest if b[0].startswith('h')], base, CHIP_PICS.get(path)) if only_heads else text
+    if path == '/about/':  # the live page shows customer logos under this heading
+        body = body.replace('<h2>Наши заказчики</h2>', '<h2>Наши заказчики</h2>' + logos(base))
     if path in LEAD_IN_BODY and lead:  # long intro reads better above the cards than in the hero
         body, lead = f'<p>{inline(lead[1], lead[2] if len(lead) > 2 else None, base)}</p>' + body, None
     content = f'''<section class="phero">
